@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Skoop Weather</title>
+    <link rel="stylesheet" href="styles.css?v=wth101">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <div class="background-overlay"></div>
+
+        <header>
+            <div class="logo">SKOOP WEATHER</div>
+            <div id="current-time" class="time">--:--</div>
+        </header>
+
+        <main>
+            <div class="weather-container">
+                <section class="current-weather">
+                    <div id="location-name" class="location">Detecting location...</div>
+                    <div class="main-stats">
+                        <div id="weather-icon" class="icon">☀️</div>
+                        <div class="temp-group">
+                            <span id="current-temp" class="temp">--</span><span class="unit">°C</span>
+                        </div>
+                    </div>
+                    <div id="weather-description" class="description">Loading weather data...</div>
+                    <div class="details">
+                        <div class="detail-item">
+                            <span class="label">HUMIDITY</span>
+                            <span id="humidity" class="value">--%</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">WIND</span>
+                            <span id="wind-speed" class="value">-- km/h</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">FEELS LIKE</span>
+                            <span id="feels-like" class="value">--°C</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="forecast">
+                    <h3>5-DAY FORECAST</h3>
+                    <div id="forecast-list" class="forecast-list">
+                        <!-- Forecast items will be injected here -->
+                        <div class="forecast-item loading"></div>
+                        <div class="forecast-item loading"></div>
+                        <div class="forecast-item loading"></div>
+                        <div class="forecast-item loading"></div>
+                        <div class="forecast-item loading"></div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <span>Powered by Skoop Agent & Open-Meteo</span>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js?v=wth101"></script>
+</body>
+</html>
